@@ -1,4 +1,4 @@
-# House Price Prediction (Streamlit)
+# House Price Prediction
 
 This is a Streamlit app that trains and compares two models (Gradient Boosting and Ridge Regression) on a housing dataset. It also has a small chat assistant that asks you questions about a house and then predicts its price.
 
